@@ -1,0 +1,12 @@
+[
+    {
+        "name": "Lunch",
+        "amount": 80.0,
+        "category": "Food"
+    },
+    {
+        "name": "Lunch",
+        "amount": 20.0,
+        "category": "Food"
+    }
+]
